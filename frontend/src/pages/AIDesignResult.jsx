@@ -1,4 +1,4 @@
-import { getImageBlob } from "../utils/imageStorage";
+﻿import { getImageBlob } from "../utils/imageStorage";
 import React, { useEffect, useState } from "react";
 import {
   ArrowRight,
@@ -20,7 +20,7 @@ import DashboardLayout from "../components/DashboardLayout";
 import { processRoomAnalysis } from "../api";
 import "./AIDesignResult.css";
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://decomind-new.onrender.com";
 function StoredImage({ src, alt = "", ...props }) {
   const [resolvedSrc, setResolvedSrc] = useState("");
 
@@ -79,19 +79,19 @@ const DEFAULT_RECOMMENDATIONS = [
   {
     name: "Modern Lounge Sofa",
     category: "Seating",
-    price: "₹32,999",
+    price: "â‚¹32,999",
     match: 95,
   },
   {
     name: "Minimal Oak Coffee Table",
     category: "Tables",
-    price: "₹8,499",
+    price: "â‚¹8,499",
     match: 92,
   },
   {
     name: "Contemporary Floor Lamp",
     category: "Lighting",
-    price: "₹4,999",
+    price: "â‚¹4,999",
     match: 89,
   },
 ];
@@ -109,7 +109,7 @@ function getBrief() {
   return readStorage("decomindDesignBrief", {
     roomType: "Living Room",
     style: "Modern",
-    budget: "₹50,000 – ₹1,00,000",
+    budget: "â‚¹50,000 â€“ â‚¹1,00,000",
     colorPalette: "Warm Neutrals",
     lighting: "Natural daylight",
     furnitureDirection: "Smart mix",
@@ -284,9 +284,9 @@ const segmentationOverlayUrl = uploadedFilename
                 `Recommended Furniture ${index + 1}`,
               category: item.categories || item.category || "Furniture",
               price: item.price_inr
-                ? `₹${Number(item.price_inr).toLocaleString("en-IN")}`
+                ? `â‚¹${Number(item.price_inr).toLocaleString("en-IN")}`
                 : item.price
-                  ? `₹${item.price}`
+                  ? `â‚¹${item.price}`
                   : "View price",
               match: Math.max(86, 96 - index * 3),
               image: item.primary_image || item.image || null,
@@ -991,7 +991,7 @@ const segmentationOverlayUrl = uploadedFilename
 
             {analysisLoading && (
               <div className="ar-suggestion">
-                <span>…</span>
+                <span>â€¦</span>
                 <p>
                   Loading analysis results. Please keep this page open.
                 </p>

@@ -1,6 +1,6 @@
-const API_BASE_URL =
+﻿const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
-  "http://127.0.0.1:5000";
+  "https://decomind-new.onrender.com";
 
 
 // ============================================================
@@ -204,3 +204,4 @@ export async function getFurnitureProduct(
 
     return await response.json();
 }
+

@@ -1,4 +1,4 @@
-
+﻿
 import { saveImageBlob } from "../utils/imageStorage";
 import React, { useRef, useState, useEffect } from "react";
 import {
@@ -15,7 +15,7 @@ import { useNavigate } from "react-router-dom";
 import DashboardLayout from "../components/DashboardLayout";
 import "./DesignStudio.css";
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://decomind-new.onrender.com";
 
 const sampleRooms = [
   { name: "Living Room", image: "/sample-room-1.jpg" },
@@ -41,7 +41,7 @@ function DesignStudio() {
   const [image, setImage] = useState(null);
   const [roomType, setRoomType] = useState("Living Room");
   const [style, setStyle] = useState("Modern");
-  const [budget, setBudget] = useState("₹ 50,000 – ₹ 1,00,000");
+  const [budget, setBudget] = useState("â‚¹ 50,000 â€“ â‚¹ 1,00,000");
   const [selectedColor, setSelectedColor] = useState(palettes[0]);
   const [customColor, setCustomColor] = useState("#426b58");
   const [showColorPicker, setShowColorPicker] = useState(false);
@@ -439,10 +439,10 @@ navigate("/ai-design-result");
                     value={budget}
                     onChange={(event) => setBudget(event.target.value)}
                   >
-                    <option>Under ₹ 25,000</option>
-                    <option>₹ 25,000 – ₹ 50,000</option>
-                    <option>₹ 50,000 – ₹ 1,00,000</option>
-                    <option>₹ 1,00,000+</option>
+                    <option>Under â‚¹ 25,000</option>
+                    <option>â‚¹ 25,000 â€“ â‚¹ 50,000</option>
+                    <option>â‚¹ 50,000 â€“ â‚¹ 1,00,000</option>
+                    <option>â‚¹ 1,00,000+</option>
                   </select>
 
                   <ChevronDown size={17} />
@@ -476,7 +476,7 @@ navigate("/ai-design-result");
                       setShowColorPicker((visible) => !visible)
                     }
                   >
-                    <span>＋</span>
+                    <span>ï¼‹</span>
                     Add custom color
                   </button>
 
@@ -532,3 +532,4 @@ navigate("/ai-design-result");
 }
 
 export default DesignStudio;
+
