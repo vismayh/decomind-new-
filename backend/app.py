@@ -24,7 +24,8 @@ CORS(
             "origins": [
                 "http://localhost:5173",
                 "http://127.0.0.1:5173",
-                "https://decomind-frontend-one.vercel.app"
+                "https://decomind-frontend-one.vercel.app",
+                "https://decomind-ai-frontend.vercel.app"
             ]
         }
     }
@@ -57,3 +58,4 @@ def health():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
