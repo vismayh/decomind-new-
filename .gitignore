@@ -1,0 +1,78 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Local development files
+.vscode/
+
+# Nested Python environments
+**/venv/
+**/.venv/
+
+# Dependencies and generated builds
+**/node_modules/
+**/dist/
+**/build/
+
+# Local secrets and credentials
+**/*.pem
+**/*serviceAccount*.json
+**/*firebase-adminsdk*.json
+
+# Local backups and generated inspection files
+**/*Backup*/
+**/*.bak
+AIDesignResult_before_IDB_fix.jsx
+AIDesignResult_inspection.txt
+chair_search_titles.txt
+recommendation_old.py
+
+# Model weights and generated outputs
+*.pt
+*.pth
+*.onnx
+
+# Runtime uploads and generated results
+/backend/uploads/
+/backend/outputs/
+
+# Model checkpoints and weights
+/sam2/checkpoints/
+**/*.safetensors
+**/*.ckpt
+
+# Local backup copies
+/backend/app.py.backup_*
+
+# Local backup and experimental source files
+**/*_before_*.py
+**/*_before_*.jsx
+**/*.backup_*
+**/*_Backup*/
+**/*_backup*/
+**/*_test.tsv
+**/*_candidate.tsv
+**/*_candidates.tsv
+/backend/dataset/furniture_before_*.tsv
+/backend/dataset/furniture_combined_*.tsv
+
+# Keep the separately cloned SAM2 repository out of the DECOMIND index
+/sam2/
+
+# Exclude files named with .before_ backup suffixes
+**/*.before_*.py
+**/*.before_*.jsx
